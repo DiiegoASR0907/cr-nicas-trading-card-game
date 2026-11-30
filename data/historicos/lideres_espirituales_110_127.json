@@ -413,9 +413,11 @@
       "dates": "1509–1564",
       "biography": "Teólogo y reformador francés cuya Institución de la religión cristiana se convirtió en una exposición influyente de la teología reformada. Desarrolló gran parte de su labor en Ginebra, donde participó en la organización de la iglesia y en debates con las autoridades civiles. La disciplina eclesiástica, las Ordenanzas de 1541 y el caso de Miguel Servet en 1553 muestran las tensiones entre autoridad religiosa y gobierno urbano. Calvino tuvo participación en la controversia y defendió el castigo de la herejía, aunque no fue juez civil único ni dictó por sí solo la sentencia.",
       "highlight_facts": [
-        "La primera edición de la Institución de la religión cristiana apareció en 1536 y fue ampliada en ediciones posteriores.",
-        "Las Ordenanzas Eclesiásticas de 1541 organizaron la vida de la iglesia ginebrina en interacción con los consejos civiles.",
-        "Miguel Servet fue ejecutado en Ginebra en 1553 tras un proceso civil; Calvino intervino en la controversia y defendió su condena."
+        "La primera edición de la Institución de la religión cristiana apareció en latín en 1536; Calvino la amplió en ediciones posteriores.",
+        "Las Ordenanzas Eclesiásticas de 1541 organizaron la estructura de la iglesia reformada de Ginebra.",
+        "El consistorio ginebrino reunía ministros y ancianos y ejercía disciplina religiosa, dentro de una ciudad con autoridades civiles propias.",
+        "Calvino participó en la controversia contra Miguel Servet y defendió su condena; la ejecución de 1553 fue resultado de un proceso civil.",
+        "Su pensamiento influyó en distintas iglesias reformadas, pero las tradiciones calvinistas posteriores no fueron uniformes."
       ],
       "curiosity": "La Ginebra de Calvino no fue un gobierno personal del teólogo: las autoridades civiles conservaron funciones decisivas, aunque la disciplina religiosa influyó en la vida pública.",
       "sources": [
@@ -434,7 +436,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -447,9 +449,11 @@
       "dates": "1469–1539 (cronología tradicional ampliamente aceptada)",
       "biography": "Guru Nanak fue maestro espiritual, poeta y figura fundacional del sijismo, reconocido como el primero de los diez Gurús humanos en la tradición sij. Sus himnos, incorporados al Guru Granth Sahib, enseñan la devoción a un Dios único, la igualdad, el servicio y la vida honesta. Las janamsakhis narran episodios de su vida y viajes, pero son relatos devocionales redactados posteriormente y no deben tratarse como registros contemporáneos. Los primeros manuscritos de sus composiciones forman parte de una historia textual compleja.",
       "highlight_facts": [
-        "Sus composiciones poéticas forman parte del Guru Granth Sahib, escritura sagrada sij.",
-        "La tradición vincula su comunidad con Kartarpur, donde se desarrolló una temprana forma de vida comunitaria sij.",
-        "Los primeros manuscritos y pothis permiten estudiar la transmisión de sus himnos antes de la compilación del Adi Granth."
+        "Sus himnos se preservan en el Guru Granth Sahib, escritura central de la tradición sij.",
+        "Enseñó la devoción a un solo Dios, la igualdad humana, el trabajo honesto y el servicio desinteresado.",
+        "La tradición sitúa una etapa importante de su comunidad en Kartarpur, en el Punjab.",
+        "Las janamsakhis narran su vida y viajes, pero fueron compuestas posteriormente y contienen elementos devocionales.",
+        "Los manuscritos tempranos de sus himnos ayudan a estudiar cómo se transmitieron antes y después de la compilación del Adi Granth."
       ],
       "curiosity": "Las janamsakhis son importantes para la memoria religiosa sij, pero sus episodios milagrosos y viajes requieren distinguirse de la evidencia histórica y manuscrita.",
       "sources": [
@@ -468,7 +472,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -481,8 +485,10 @@
       "dates": "1515–1582",
       "biography": "Religiosa carmelita, escritora y reformadora castellana que impulsó, junto con colaboradores, la reforma descalza del Carmelo y fundó conventos. Sus obras —entre ellas Libro de la vida, Camino de perfección y Las moradas— son centrales para la literatura mística en español. El Libro de la vida fue redactado a petición de sus confesores y revisado; su manuscrito fue retenido por la Inquisición hasta 1586. Su familia tenía ascendencia conversa, dato relevante para comprender el contexto social de la España del siglo XVI.",
       "highlight_facts": [
-        "Fundó conventos reformados y participó en la reorganización de la rama descalza del Carmelo.",
-        "Escribió Libro de la vida, Camino de perfección y Las moradas, obras centrales de la mística española.",
+        "Impulsó la reforma descalza del Carmelo y fundó comunidades religiosas junto con colaboradores.",
+        "Entre sus obras más influyentes están Libro de la vida, Camino de perfección y Las moradas.",
+        "El Libro de la vida fue escrito a petición de sus confesores y combina experiencia espiritual, reflexión y convenciones literarias.",
+        "Su manuscrito fue examinado por autoridades religiosas y permaneció retenido por la Inquisición hasta 1586.",
         "Fue canonizada en 1622 y declarada doctora de la Iglesia católica en 1970."
       ],
       "curiosity": "El Libro de la vida no es una autobiografía moderna: combina autorrepresentación espiritual, convenciones literarias y una respuesta a la vigilancia de sus confesores e inquisidores.",
@@ -502,7 +508,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -515,9 +521,11 @@
       "dates": "c. 1181/1182–1226",
       "biography": "Predicador de Asís y fundador del movimiento de los Hermanos Menores, asociado a la pobreza voluntaria, la fraternidad y el servicio. La regla franciscana definitiva recibió aprobación papal en 1223 y Francisco fue canonizado en 1228. En 1219 cruzó las líneas durante la Quinta Cruzada y se entrevistó con el sultán al-Malik al-Kamil en Egipto. El encuentro está atestiguado por fuentes cercanas, pero los detalles y su interpretación posterior como diálogo interreligioso moderno deben tratarse con cautela.",
       "highlight_facts": [
-        "La Regla definitiva de los Hermanos Menores recibió aprobación papal en 1223.",
-        "En 1219 se reunió con el sultán al-Malik al-Kamil durante el sitio cruzado de Damieta.",
-        "Fue canonizado por Gregorio IX en 1228, dos años después de su muerte."
+        "La regla definitiva de los Hermanos Menores recibió aprobación papal en 1223.",
+        "En 1219 se entrevistó con el sultán al-Malik al-Kamil durante la Quinta Cruzada, en el contexto del sitio de Damieta.",
+        "Las fuentes cercanas confirman el encuentro, pero no permiten reconstruir con seguridad todas las palabras intercambiadas.",
+        "Su movimiento enfatizó la pobreza voluntaria, la fraternidad y la predicación.",
+        "Gregorio IX lo canonizó en 1228, apenas dos años después de su muerte."
       ],
       "curiosity": "La reunión con al-Kamil fue un episodio real en contexto de cruzada; los testimonios no permiten reconstruir con precisión todo lo que se dijo en la audiencia.",
       "sources": [
@@ -536,7 +544,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -550,8 +558,10 @@
       "biography": "Moisés ben Maimón, conocido como Maimónides o Rambam, fue filósofo, jurista y médico judío nacido en Córdoba. Su Mishné Torá sistematizó la ley judía y su Guía de los perplejos, concluida hacia 1190, examinó la relación entre filosofía aristotélica y tradición religiosa. Tras la conquista almohade de Córdoba en 1148, su familia abandonó al-Ándalus y pasó por el norte de África antes de establecerse en Egipto. También escribió tratados médicos y ejerció como médico en El Cairo.",
       "highlight_facts": [
         "Nació en Córdoba en 1138 y murió en Fustat, Egipto, en 1204.",
-        "La Mishné Torá es una extensa sistematización de la ley judía cuya recepción generó debates rabínicos.",
-        "La Guía de los perplejos, terminada hacia 1190, dialoga con la filosofía aristotélica y la tradición judía."
+        "La Mishné Torá organizó sistemáticamente amplias áreas de la ley judía y provocó debates entre autoridades rabínicas.",
+        "La Guía de los perplejos, concluida hacia 1190, examina la relación entre filosofía aristotélica y tradición judía.",
+        "Tras la conquista almohade de Córdoba en 1148, su familia abandonó al-Ándalus y pasó por el norte de África.",
+        "Ejerció la medicina en Egipto y escribió tratados médicos además de sus obras filosóficas y jurídicas."
       ],
       "curiosity": "Además de filósofo y jurista, Maimónides fue médico y escribió tratados sobre enfermedades, higiene y tratamiento.",
       "sources": [
@@ -570,7 +580,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -583,9 +593,11 @@
       "dates": "c. 400 d. C. como propuesta académica para el Pātañjalayogaśāstra; autoría debatida",
       "biography": "Sabio tradicional asociado a los Yoga Sutras, texto que sistematiza una vía de disciplina mental, concentración y liberación. La datación de la obra y la identidad de su autor son debatidas; estudios filológicos han propuesto que el Pātañjalayogaśāstra, incluidos los sutras y su comentario, tomó forma hacia finales del siglo IV o alrededor del año 400 d. C. No hay base suficiente para identificar sin matices a este Patanjali con el gramático del Mahābhāṣya o con autores de obras médicas.",
       "highlight_facts": [
-        "Los Yoga Sutras sistematizan conceptos y prácticas de una tradición de yoga anterior al texto.",
-        "Una propuesta filológica sitúa la composición del Pātañjalayogaśāstra alrededor de 380–400 d. C.",
-        "La identificación del autor de los Yoga Sutras con el gramático Patanjali no está demostrada."
+        "Los Yoga Sutras presentan una sistematización de prácticas y conceptos de una tradición de yoga anterior al texto.",
+        "Una propuesta filológica fecha el Pātañjalayogaśāstra aproximadamente hacia finales del siglo IV o alrededor del año 400 d. C.",
+        "El texto describe un camino de disciplina mental, concentración y liberación.",
+        "No está demostrada la identificación del autor de los Yoga Sutras con el gramático que compuso el Mahābhāṣya.",
+        "Los especialistas debaten si los sutras y su comentario, el Bhāṣya, deben estudiarse como una unidad textual."
       ],
       "curiosity": "Algunos especialistas estudian los sutras y su comentario (Bhāṣya) como una unidad textual, lo que cambia la forma de fechar la obra.",
       "sources": [
@@ -604,7 +616,7 @@
       ],
       "historical_nature": "Histórico/tradicional; cronología o atribución debatida",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -617,9 +629,11 @@
       "dates": "c. 150–250 d. C. (cronología aproximada)",
       "biography": "Monje y filósofo budista indio, figura principal de la escuela Madhyamaka. Su obra más importante, la Mūlamadhyamakakārikā, desarrolla una filosofía de la vacuidad y del surgimiento dependiente, cuestionando que los fenómenos posean una esencia independiente. Se le atribuyen otros tratados con distintos grados de aceptación; la existencia de autores posteriores llamados Nāgārjuna y la atribución de textos a autoridades prestigiosas complican la delimitación de su corpus. Los datos biográficos seguros son escasos y su origen en el sur de India es probable, no definitivo.",
       "highlight_facts": [
-        "La Mūlamadhyamakakārikā es la obra central asociada a Nāgārjuna y a la filosofía Madhyamaka.",
-        "Su análisis de la vacuidad cuestiona la existencia inherente o independiente de los fenómenos; no equivale a afirmar que nada existe.",
-        "La atribución de otros textos a Nāgārjuna debe evaluarse individualmente, pues no hay un corpus único aceptado sin reservas."
+        "La Mūlamadhyamakakārikā es la obra central asociada a Nāgārjuna y a la escuela Madhyamaka.",
+        "Su análisis de la vacuidad cuestiona que los fenómenos posean existencia inherente; no afirma simplemente que nada exista.",
+        "El surgimiento dependiente es clave para comprender su crítica a las esencias independientes.",
+        "Los datos biográficos son escasos y su origen en el sur de India es probable, pero no definitivo.",
+        "Otros tratados atribuidos a Nāgārjuna tienen grados distintos de aceptación y deben evaluarse individualmente."
       ],
       "curiosity": "La SEP distingue un núcleo de obras cuya atribución es ampliamente aceptada de otros textos asociados al nombre de Nāgārjuna con menor seguridad.",
       "sources": [
@@ -638,7 +652,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. Bloque HIS-121–HIS-132 aprobado globalmente e integrado; cinco hechos históricos por ficha. Se preservan estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     }
   ],
