@@ -213,11 +213,13 @@
       "dates": "1371–1433 (muerte habitualmente situada en 1433; algunas fuentes proponen 1435)",
       "biography": "Almirante de la dinastía Ming, nacido Ma He, que dirigió siete grandes expediciones navales entre 1405 y 1433 durante los reinados de Yongle y Xuande. Las flotas recorrieron el sudeste asiático y el océano Índico hasta puertos de India, Arabia y África oriental. Sus misiones combinaron diplomacia, comercio, relaciones tributarias y demostración del poder estatal Ming; no fueron viajes privados ni deben describirse como una versión de la exploración europea.",
       "highlight_facts": [
-        "Dirigió siete expediciones navales entre 1405 y 1433.",
-        "Las inscripciones de Liujiagang y Changle de 1431 ofrecen testimonios vinculados a las expediciones.",
-        "Las cifras extraordinarias sobre el tamaño de los llamados barcos del tesoro siguen discutidas y no deben presentarse como datos seguros."
+        "Dirigió siete expediciones navales entre 1405 y 1433 durante los reinados de Yongle y Xuande.",
+        "Las flotas recorrieron puertos del sudeste asiático y del océano Índico.",
+        "Las expediciones llegaron a regiones de India, Arabia y África oriental.",
+        "Las inscripciones de Liujiagang y Changle documentan aspectos de sus viajes y actividades.",
+        "Sus misiones combinaron diplomacia, comercio, relaciones tributarias y demostración del poder estatal Ming."
       ],
-      "curiosity": "Zheng He fue musulmán y funcionario de la corte Ming; su identidad y carrera se entienden dentro de la historia política y marítima de la China Ming.",
+      "curiosity": "Zheng He fue musulmán y funcionario de la corte Ming; su identidad y carrera se entienden dentro de la historia política y marítima de la China Ming. No presentar como datos seguros las cifras extraordinarias sobre el tamaño de los barcos del tesoro.",
       "sources": [
         {
           "title": "Edward L. Dreyer, Smithsonian Libraries: Zheng He: China and the Oceans in the Early Ming Dynasty, 1405–1433",
@@ -234,7 +236,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -250,11 +252,13 @@
       "dates": "Floreció c. 1000; fechas vitales desconocidas",
       "biography": "Explorador nórdico conocido por las sagas islandesas, que lo relacionan con viajes desde Groenlandia hacia tierras llamadas Vinland. La arqueología confirma presencia nórdica en L’Anse aux Meadows, Terranova, en el siglo XI; un estudio dendrocronológico fechó actividad allí en 1021. Esa evidencia no demuestra por sí sola que Leif encabezara personalmente todos los viajes narrados. Las sagas fueron escritas generaciones después y ofrecen versiones distintas de los episodios.",
       "highlight_facts": [
-        "Las sagas principales que lo mencionan son la Saga de los groenlandeses y la Saga de Erik el Rojo.",
-        "L’Anse aux Meadows es el único asentamiento nórdico confirmado en América del Norte.",
-        "Un estudio de anillos de árboles estableció presencia nórdica en el sitio en 1021."
+        "Las sagas islandesas lo presentan como hijo de Erik el Rojo.",
+        "La tradición lo relaciona con un viaje desde Groenlandia hacia Vinland.",
+        "La arqueología confirma presencia nórdica en L’Anse aux Meadows, Terranova.",
+        "Un estudio dendrocronológico estableció actividad nórdica en el sitio en 1021.",
+        "La evidencia arqueológica confirma presencia nórdica en América del Norte, pero no demuestra que Leif dirigiera personalmente todos los viajes narrados en las sagas."
       ],
-      "curiosity": "La arqueología confirma presencia nórdica en Terranova, pero no verifica cada episodio ni cada protagonista de las sagas de Vinland.",
+      "curiosity": "La arqueología confirma presencia nórdica en Terranova, pero no verifica cada episodio ni cada protagonista de las sagas de Vinland. Separar la evidencia arqueológica de los relatos literarios de las sagas, escritas generaciones después.",
       "sources": [
         {
           "title": "Nature: Evidence for European presence in the Americas in AD 1021",
@@ -271,7 +275,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -286,11 +290,13 @@
       "dates": "1728–1779",
       "biography": "Oficial naval y cartógrafo británico que comandó tres expediciones por el Pacífico entre 1768 y 1779. Sus diarios y levantamientos cartográficos registraron Nueva Zelanda, la costa oriental de Australia y numerosas islas desde una perspectiva europea, dentro de proyectos científicos y de expansión imperial. En el segundo viaje cruzó el círculo polar antártico, sin avistar el continente. Murió en Kealakekua Bay, Hawái, el 14 de febrero de 1779, durante un enfrentamiento que causó también numerosas muertes hawaianas y británicas.",
       "highlight_facts": [
-        "En Tahití observó el tránsito de Venus de 1769 como parte de un programa científico internacional.",
-        "Cartografió Nueva Zelanda y la costa oriental de Australia en 1769–1770.",
-        "En su segundo viaje cruzó el círculo polar antártico; murió en Hawái durante su tercera expedición."
+        "Comandó la expedición del Endeavour de 1768 a 1771.",
+        "En Tahití, en 1769, participó en la observación del tránsito de Venus.",
+        "Cartografió Nueva Zelanda y la costa oriental de Australia durante el primer viaje.",
+        "En su segundo viaje cruzó el círculo polar antártico y circunnavegó regiones australes.",
+        "Murió en Hawái en 1779 durante un enfrentamiento en la bahía de Kealakekua."
       ],
-      "curiosity": "Los diarios de Cook son testimonios europeos de encuentros en el Pacífico; no convierten en tierras desconocidas lugares habitados y nombrados por sus pueblos.",
+      "curiosity": "Contextualizar sus expediciones dentro de la cartografía, la ciencia y la expansión imperial británica, sin borrar la historia de los pueblos del Pacífico.",
       "sources": [
         {
           "title": "National Museum of Australia: Cook’s journal: transcripciones del viaje del Endeavour",
@@ -307,7 +313,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -322,11 +328,13 @@
       "dates": "1872–1928",
       "biography": "Explorador polar noruego que encabezó la expedición de la Gjøa, primera travesía completa del Paso del Noroeste realizada por una misma expedición y embarcación entre 1903 y 1906. En 1911 dirigió la expedición que alcanzó el Polo Sur geográfico el 14 de diciembre, antes que el equipo de Robert Falcon Scott. Su trabajo ártico dependió de observaciones científicas y de conocimientos prácticos inuit sobre vestimenta, desplazamiento y adaptación al entorno. Desapareció en 1928 durante una misión aérea de rescate en el Ártico.",
       "highlight_facts": [
-        "La Gjøa completó el Paso del Noroeste entre 1903 y 1906, tras varias invernadas.",
-        "Alcanzó el Polo Sur el 14 de diciembre de 1911 con un equipo que utilizó esquís y trineos de perros.",
-        "Desapareció en junio de 1928 durante la búsqueda de la expedición de Umberto Nobile."
+        "Dirigió la expedición de la Gjøa, que completó el Paso del Noroeste entre 1903 y 1906.",
+        "Organizó una expedición antártica que partió en 1910.",
+        "Alcanzó el Polo Sur geográfico el 14 de diciembre de 1911.",
+        "Su equipo utilizó esquís y trineos de perros para desplazarse por la Antártida.",
+        "Desapareció en 1928 durante una misión de búsqueda y rescate en el Ártico."
       ],
-      "curiosity": "Las técnicas y conocimientos inuit fueron fundamentales para la adaptación y supervivencia de los exploradores europeos en el Ártico.",
+      "curiosity": "Reconocer el conocimiento práctico inuit que influyó en las técnicas de supervivencia y desplazamiento polar.",
       "sources": [
         {
           "title": "Fram Museum: The Gjøa Expedition (1903–1906)",
@@ -343,7 +351,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -358,11 +366,13 @@
       "dates": "1874–1922",
       "biography": "Explorador polar anglo-irlandés que dirigió la Expedición Imperial Transantártica de 1914–1917. El Endurance quedó atrapado en el mar de Weddell y fue destruido por el hielo en 1915, antes de que comenzara el cruce continental previsto. Shackleton y cinco compañeros navegaron desde isla Elefante hasta Georgia del Sur para pedir ayuda; los 28 integrantes de la partida del Endurance sobrevivieron. La partida del mar de Ross, perteneciente a la misma expedición, perdió tres hombres.",
       "highlight_facts": [
-        "El Endurance quedó atrapado en el hielo en 1915 y se hundió antes de iniciar el cruce de la Antártida.",
-        "Shackleton y cinco compañeros cruzaron en el James Caird desde isla Elefante hasta Georgia del Sur.",
-        "Los 28 integrantes de la partida del Endurance sobrevivieron; tres miembros de la partida del mar de Ross murieron."
+        "Dirigió la Expedición Imperial Transantártica, iniciada en 1914.",
+        "El Endurance quedó atrapado en el hielo y fue destruido en 1915.",
+        "Shackleton y cinco compañeros navegaron en el James Caird desde isla Elefante hasta Georgia del Sur.",
+        "La partida del Endurance, formada por 28 hombres, sobrevivió y fue rescatada.",
+        "La expedición no completó el cruce continental previsto; su historia quedó asociada principalmente a la supervivencia y el rescate."
       ],
-      "curiosity": "La expedición transantártica no completó el cruce previsto: su legado se asocia principalmente a la supervivencia y rescate de la partida del Endurance.",
+      "curiosity": "Distinguir a los supervivientes de la partida del Endurance de la partida del mar de Ross, que sufrió tres muertes.",
       "sources": [
         {
           "title": "Library of Congress: South: The Story of Shackleton’s Last Expedition",
@@ -379,7 +389,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -394,11 +404,13 @@
       "dates": "1304–1368/1369",
       "biography": "Jurista y viajero marroquí que salió de Tánger en 1325 para peregrinar a La Meca y viajó durante casi tres décadas por regiones de África, Oriente Próximo, Asia central, India y el sudeste asiático. La Rihla fue dictada por Ibn Battuta por encargo del sultán meriní Abu Inan y redactada por el secretario Ibn Juzayy, que terminó su trabajo en 1355–1356. No es un diario de campo continuo: combina memoria, convenciones literarias, información recibida y experiencia personal; algunos tramos del itinerario siguen debatidos.",
       "highlight_facts": [
-        "Partió de Tánger el 14 de junio de 1325 para realizar la peregrinación a La Meca.",
-        "Sirvió como juez en el sultanato de Delhi y visitó diversas cortes del mundo islámico.",
-        "La Rihla fue dictada y editada por Ibn Juzayy por encargo del sultán Abu Inan."
+        "Partió de Tánger en 1325 para realizar la peregrinación a La Meca.",
+        "Viajó durante décadas por regiones de África, Oriente Próximo y Asia.",
+        "Sirvió como juez en el sultanato de Delhi.",
+        "Su relato describe distintas cortes, ciudades y rutas comerciales del mundo medieval.",
+        "La Rihla fue dictada por Ibn Battuta y redactada por su secretario Ibn Juzayy por encargo del sultán Abu Inan."
       ],
-      "curiosity": "Ibn Juzayy explicó que reorganizó y redactó el dictado de Ibn Battuta; la obra no es una transcripción literal ni un diario contemporáneo completo.",
+      "curiosity": "La Rihla no es un diario contemporáneo completo ni una transcripción literal; combina memoria, experiencia e información recibida.",
       "sources": [
         {
           "title": "Library of Congress: Ibn Battuta’s Rihla: manuscrito y edición digital",
@@ -415,7 +427,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -431,10 +443,12 @@
       "biography": "Médico, misionero y explorador escocés que recorrió regiones del África austral y central. Entre 1852 y 1856 atravesó el continente de oeste a este con apoyo de guías, comunidades y redes africanas. Llegó en 1855 a Mosi-oa-Tunya, conocida por pueblos locales, y difundió el nombre colonial Victoria Falls. Su última expedición, iniciada en 1866, investigó regiones vinculadas a los grandes lagos y las fuentes del Nilo. Su oposición al comercio esclavista coexistió con una misión cristiana y una visión victoriana del comercio y la expansión europea.",
       "highlight_facts": [
         "Atravesó África austral de oeste a este entre 1852 y 1856.",
-        "Llegó a Mosi-oa-Tunya en 1855 y popularizó el nombre Victoria Falls.",
-        "Sus diarios de la última expedición (1866–1873) documentan sus viajes por África central."
+        "Llegó en 1855 a Mosi-oa-Tunya, conocida localmente antes de su llegada.",
+        "Difundió el nombre colonial Victoria Falls.",
+        "Su última expedición, iniciada en 1866, recorrió regiones de África central vinculadas a los grandes lagos.",
+        "Sus diarios documentan exploración, relaciones con comunidades africanas y las dificultades de sus expediciones."
       ],
-      "curiosity": "La cascada ya era conocida por las comunidades locales como Mosi-oa-Tunya antes de que Livingstone difundiera su nombre colonial.",
+      "curiosity": "La cascada ya era conocida por las comunidades locales como Mosi-oa-Tunya antes de que Livingstone difundiera su nombre colonial. Presentar su oposición al comercio esclavista junto con el contexto misionero y colonial de su actividad.",
       "sources": [
         {
           "title": "Library of Congress: The Last Journals of David Livingstone, 1865–1873",
@@ -451,7 +465,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -466,11 +480,13 @@
       "dates": "c. 1475–1519",
       "biography": "Conquistador castellano que en 1513 encabezó una expedición a través del istmo de Panamá y fue el primer europeo del que se conserva registro de haber avistado el océano Pacífico desde ese istmo. La expedición dependió de guías, informantes, cargadores y alianzas indígenas. La toma de posesión del llamado Mar del Sur fue una reivindicación imperial castellana, no un descubrimiento del océano ni una transferencia de soberanía reconocida por los pueblos de la región. Fue ejecutado en Acla en 1519 por orden de Pedrarias Dávila tras un conflicto político.",
       "highlight_facts": [
-        "Encabezó en 1513 la expedición castellana que llegó al Pacífico desde el istmo de Panamá.",
-        "La travesía dependió de guías y aliados indígenas, cuya participación debe reconocerse.",
+        "Participó en la fundación de Santa María la Antigua del Darién en 1510.",
+        "En 1513 encabezó una expedición a través del istmo de Panamá.",
+        "La travesía llegó al océano Pacífico, llamado entonces Mar del Sur por los expedicionarios castellanos.",
+        "La expedición dependió de guías, informantes y aliados indígenas.",
         "Fue ejecutado en Acla en 1519 por orden de Pedrarias Dávila."
       ],
-      "curiosity": "La expresión «descubrimiento del Pacífico» refleja una perspectiva europea: el océano y sus costas ya eran conocidos y recorridos por pueblos indígenas.",
+      "curiosity": "No describir el océano como descubierto en sentido universal; era conocido y recorrido por pueblos indígenas.",
       "sources": [
         {
           "title": "HISTORY: Vasco Núñez de Balboa: expedition of 1513 and execution",
@@ -487,7 +503,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -502,11 +518,13 @@
       "dates": "c. 1490–1559",
       "biography": "Explorador, funcionario y cronista castellano que sobrevivió al desastre de la expedición de Pánfilo de Narváez, iniciada en 1527 y desarticulada tras naufragios y dispersión en 1528. Cabeza de Vaca y otros tres supervivientes alcanzaron asentamientos españoles en Nueva España en 1536, después de años entre distintas comunidades indígenas. Su Naufragios, publicado en 1542, es un testimonio excepcional sobre esas sociedades y experiencias, pero fue redactado para la Corona y refleja intereses y categorías coloniales. Más tarde fue gobernador del Río de la Plata.",
       "highlight_facts": [
-        "Fue uno de los cuatro supervivientes que llegaron a Nueva España en 1536.",
-        "Naufragios se publicó en 1542 y relata la expedición de Narváez y los años de supervivencia.",
-        "Posteriormente fue gobernador del Río de la Plata y entró en conflicto con autoridades coloniales."
+        "Participó en la expedición de Pánfilo de Narváez, iniciada en 1527.",
+        "Fue uno de los cuatro supervivientes que alcanzaron Nueva España en 1536.",
+        "Pasó años entre distintas comunidades indígenas después del desastre de la expedición.",
+        "Publicó Naufragios en 1542, relato de la expedición y de su supervivencia.",
+        "Más tarde fue gobernador del Río de la Plata y entró en conflicto con autoridades coloniales."
       ],
-      "curiosity": "Naufragios es una fuente europea sobre comunidades indígenas del siglo XVI, no una narración neutral ni una voz indígena directa.",
+      "curiosity": "Naufragios es una fuente valiosa, pero escrita desde la perspectiva de un europeo al servicio de la Corona.",
       "sources": [
         {
           "title": "Smithsonian Libraries and Archives: Relación / Naufragios de Álvar Núñez Cabeza de Vaca: edición histórica",
@@ -523,7 +541,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -538,11 +556,13 @@
       "dates": "1821–1890",
       "biography": "Explorador, traductor, orientalista y oficial británico conocido por sus viajes por Asia, África y Oriente Próximo. En 1853 peregrinó a La Meca bajo identidad musulmana y disfraz, según sus propios escritos. En 1857–1858 dirigió con John Hanning Speke una expedición a África oriental que llegó al lago Tanganica; Speke continuó hacia el lago Victoria, que propuso como fuente del Nilo. Burton fue un prolífico escritor y traductor, pero sus obras deben leerse críticamente por sus intervenciones editoriales y los marcos orientalistas y coloniales del siglo XIX.",
       "highlight_facts": [
-        "Realizó la peregrinación a La Meca en 1853 bajo identidad y vestimenta musulmanas.",
-        "La expedición con John Hanning Speke llegó al lago Tanganica en 1858.",
-        "Publicó traducciones influyentes, entre ellas Las mil y una noches, acompañadas de notas e intervenciones editoriales."
+        "Estudió numerosas lenguas y trabajó como oficial al servicio británico en India.",
+        "Realizó la peregrinación a La Meca en 1853 bajo identidad musulmana, según su propio relato.",
+        "En 1857–1858 participó con John Hanning Speke en una expedición a África oriental.",
+        "La expedición llegó al lago Tanganica; Speke continuó hacia el lago Victoria.",
+        "Publicó traducciones influyentes, entre ellas una extensa edición de Las mil y una noches con notas."
       ],
-      "curiosity": "Burton y Speke tuvieron una disputa personal y geográfica sobre las fuentes del Nilo; no debe atribuirse a Burton el descubrimiento del lago Victoria.",
+      "curiosity": "Burton y Speke tuvieron una disputa personal y geográfica sobre las fuentes del Nilo; no debe atribuirse a Burton el descubrimiento del lago Victoria. Revisar críticamente sus escritos por sus intervenciones editoriales y los marcos orientalistas y coloniales del siglo XIX.",
       "sources": [
         {
           "title": "Royal Asiatic Society Archives: Richard Francis Burton: archivo biográfico y colecciones",
@@ -559,7 +579,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -575,11 +595,13 @@
       "dates": "c. 1450–después de 1498 (destino y fecha de muerte desconocidos)",
       "biography": "Navegante de origen italiano, conocido como John Cabot en Inglaterra, que obtuvo apoyo de Enrique VII para explorar el Atlántico norte. En 1497 realizó una travesía desde Bristol en el Matthew y llegó a una costa de Norteamérica, cuya localización exacta sigue debatida. La documentación contemporánea incluye cartas de comerciantes y diplomáticos, pero no se conserva un relato escrito por Cabot. Emprendió otra expedición en 1498; su destino final no está documentado. Sus viajes fueron utilizados después por Inglaterra para reivindicaciones territoriales.",
       "highlight_facts": [
-        "Recibió cartas patentes de Enrique VII en 1496 para explorar bajo bandera inglesa.",
-        "Llegó a una costa norteamericana en 1497 a bordo del Matthew; el punto exacto de desembarco es debatido.",
-        "Una nueva expedición partió en 1498 y se desconoce el destino de Cabot."
+        "Recibió cartas patentes de Enrique VII en 1496.",
+        "Partió de Bristol en 1497 a bordo del Matthew.",
+        "Llegó a una costa de Norteamérica, aunque el lugar exacto de desembarco sigue debatido.",
+        "Su viaje fue utilizado posteriormente por Inglaterra para apoyar reivindicaciones territoriales.",
+        "Una nueva expedición partió en 1498; se desconoce el destino final de Cabot."
       ],
-      "curiosity": "Las cartas contemporáneas permiten reconstruir parcialmente el viaje de 1497, pero no establecen con certeza el punto exacto de llegada ni el destino final de Cabot.",
+      "curiosity": "No afirmar como certeza una ubicación exacta del desembarco ni su fecha de muerte.",
       "sources": [
         {
           "title": "Dictionary of Canadian Biography: John Cabot: contemporary documentation and debated landfall",
@@ -596,7 +618,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -612,11 +634,13 @@
       "dates": "c. 1450–1500",
       "biography": "Navegante portugués que dirigió la expedición de 1487–1488 que rodeó el extremo meridional de África y alcanzó aguas del océano Índico desde el Atlántico. El viaje demostró para la navegación portuguesa la continuidad marítima alrededor del continente y preparó la ruta que Vasco da Gama seguiría hacia India. La denominación Cabo das Tormentas se asocia a la expedición; la tradición atribuye a Juan II el nombre Cabo da Boa Esperança. Dias acompañó a la flota de Cabral en 1500 y murió durante la travesía.",
       "highlight_facts": [
+        "Dirigió una expedición que salió de Portugal en 1487.",
         "Rodeó el extremo meridional de África en 1488.",
-        "La expedición llamó al cabo Cabo das Tormentas; la monarquía portuguesa difundió el nombre Cabo da Boa Esperança.",
-        "Acompañó a la expedición de Pedro Álvares Cabral en 1500 y murió en el naufragio de la flota."
+        "La expedición abrió para la navegación portuguesa el acceso marítimo desde el Atlántico hacia el océano Índico.",
+        "El cabo fue asociado con el nombre Cabo das Tormentas; la tradición atribuye a Juan II el nombre Cabo da Boa Esperança.",
+        "Acompañó la expedición de Pedro Álvares Cabral en 1500 y murió durante la travesía."
       ],
-      "curiosity": "La ruta marítima portuguesa se apoyó en conocimientos de navegación y redes comerciales africanas preexistentes, no en un océano sin historia.",
+      "curiosity": "Reconocer que las rutas marítimas africanas y del Índico tenían conocimientos y redes previas.",
       "sources": [
         {
           "title": "Marinha Portuguesa: Bartolomeu Dias: expedición y paso al Índico",
@@ -633,7 +657,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal completada en esta pasada; conserva cautelas historiográficas y requiere aprobación editorial formal antes de impresión.",
+      "editorial_note": "Bloque HIS-097–HIS-108 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
