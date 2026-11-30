@@ -19,7 +19,9 @@
       "highlight_facts": [
         "La tradición sitúa su despertar en Bodh Gaya y su primera enseñanza en el Parque de los Ciervos, en Sarnath.",
         "La comunidad monástica temprana fue esencial para preservar y transmitir las enseñanzas atribuidas al Buda.",
-        "No existe una fecha biográfica consensuada; «siglo V a. C.» es una aproximación académica, no una fecha exacta."
+        "No existe una fecha biográfica consensuada; «siglo V a. C.» es una aproximación académica, no una fecha exacta.",
+        "Sus enseñanzas se asocian con las Cuatro Nobles Verdades y el camino que conduce al cese del sufrimiento.",
+        "Las biografías tradicionales incluyen episodios doctrinales y milagrosos que no pueden tratarse como datos contemporáneos verificables."
       ],
       "curiosity": "Los cánones budistas no constituyen un único texto uniforme: las distintas escuelas preservaron colecciones y variantes propias.",
       "sources": [
@@ -38,7 +40,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -53,7 +55,9 @@
       "highlight_facts": [
         "La tradición sitúa su actividad docente en el estado de Lu, durante el periodo de Primaveras y Otoños.",
         "Las Analectas contienen materiales de transmisión diversa y no pueden tratarse como transcripción literal de sus palabras.",
-        "Su autoridad fue reinterpretada por escuelas y gobiernos chinos posteriores, especialmente durante la época imperial."
+        "Su enseñanza se asocia con la benevolencia (ren), los ritos (li), el aprendizaje y la responsabilidad moral.",
+        "Su autoridad fue reinterpretada por escuelas y gobiernos chinos posteriores, especialmente durante la época imperial.",
+        "Algunos textos excavados en Guodian contienen materiales relacionados con el entorno confuciano, sin atribuirlos directamente a Confucio."
       ],
       "curiosity": "Algunos textos excavados en Guodian contienen dichos y materiales relacionados con el entorno confuciano sin atribuirlos directamente a Confucio.",
       "sources": [
@@ -72,7 +76,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -87,7 +91,9 @@
       "highlight_facts": [
         "Los manuscritos de Guodian, depositados hacia 300 a. C., contienen pasajes que hoy forman parte del Daodejing.",
         "Los manuscritos de Mawangdui, hallados en una tumba sellada en 168 a. C., conservan otra organización textual.",
-        "El Daodejing fue transmitido y editado en versiones distintas; la división actual en 81 capítulos no es universal ni necesariamente original."
+        "El Daodejing fue transmitido y editado en versiones distintas; la división actual en 81 capítulos no es universal ni necesariamente original.",
+        "La existencia de un único autor histórico llamado Laozi que compusiera todo el texto no está demostrada.",
+        "La tradición cuenta que Laozi abandonó China y dejó el texto a petición de un guardián; el relato no puede verificarse como biografía."
       ],
       "curiosity": "Los manuscritos de Guodian no contienen el Daodejing completo tal como se lee hoy, sino grupos de pasajes en un orden diferente.",
       "sources": [
@@ -106,7 +112,7 @@
       ],
       "historical_nature": "Histórico/tradicional; cronología o atribución debatida",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -121,7 +127,9 @@
       "highlight_facts": [
         "Los Gathas constituyen el núcleo más antiguo del Avesta y la fuente central para estudiar su pensamiento.",
         "La datación de Zarathustra se debate entre propuestas muy distantes; c. 1000 a. C. es una hipótesis, no una fecha segura.",
-        "La tradición relaciona su enseñanza con Ahura Mazda, la verdad y la elección moral."
+        "La tradición relaciona su enseñanza con Ahura Mazda, la verdad y la elección moral.",
+        "Los Gathas están compuestos en avéstico antiguo, una lengua cuya comparación lingüística ayuda a estimar su antigüedad.",
+        "El zoroastrismo posterior desarrolló prácticas y doctrinas a lo largo de siglos; no todas pueden atribuirse directamente al profeta histórico."
       ],
       "curiosity": "La ausencia de referencias históricas fechables dentro del Avesta impide fijar la vida de Zoroastro mediante una cronología externa directa.",
       "sources": [
@@ -140,7 +148,7 @@
       ],
       "historical_nature": "Histórico/tradicional; cronología o atribución debatida",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -155,7 +163,9 @@
       "highlight_facts": [
         "La tradición jaina lo considera el vigésimo cuarto tirthankara y lo vincula con la consolidación de la comunidad jaina.",
         "Los textos tempranos jainas, como el Ācārāṅga y el Kalpa Sūtra, transmiten episodios de su vida, pero su redacción y transmisión requieren crítica textual.",
-        "Sus fechas tradicionales 599–527 a. C. no son universalmente aceptadas por la investigación moderna."
+        "Sus fechas tradicionales 599–527 a. C. no son universalmente aceptadas por la investigación moderna.",
+        "Su enseñanza ascética destacó la no violencia (ahimsa), la verdad, la no apropiación y el desapego.",
+        "La tradición jaina reconoce tirthankaras anteriores; por ello, llamarlo fundador absoluto del jainismo simplifica su propia historia religiosa."
       ],
       "curiosity": "La tradición jaina presenta una sucesión de tirthankaras anteriores a Mahavira; por eso «fundador del jainismo» es una simplificación inadecuada.",
       "sources": [
@@ -174,7 +184,7 @@
       ],
       "historical_nature": "Histórico/tradicional; cronología o atribución debatida",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -189,7 +199,9 @@
       "highlight_facts": [
         "La tradición bíblica lo vincula con el Éxodo, la alianza del Sinaí y la transmisión de la Ley.",
         "El Pentateuco es una colección textual de composición y redacción complejas, no un testimonio unitario contemporáneo.",
-        "No existe consenso histórico que permita fijar una cronología biográfica de Moisés o verificar de manera independiente todos los episodios del Éxodo."
+        "No existe consenso histórico que permita fijar una cronología biográfica de Moisés o verificar de manera independiente todos los episodios del Éxodo.",
+        "El Corán también lo presenta como profeta y relata episodios de su enfrentamiento con el faraón.",
+        "Las tradiciones judía, cristiana e islámica lo consideran una figura fundamental, aunque sus relatos y énfasis difieren."
       ],
       "curiosity": "La falta de confirmación externa no demuestra por sí sola que no existiera ninguna memoria histórica detrás de las tradiciones mosaicas.",
       "sources": [
@@ -208,7 +220,7 @@
       ],
       "historical_nature": "Figura fundacional de tradición; historicidad individual no verificable con la evidencia disponible",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -223,7 +235,9 @@
       "highlight_facts": [
         "El Génesis sitúa sus relatos entre Mesopotamia y Canaán, dentro de narraciones sobre parentesco, migración y alianza.",
         "Las tradiciones sobre Abraham contienen elementos de distintas épocas y no pueden fecharse como una biografía unitaria.",
-        "Su figura es central para las genealogías religiosas de judaísmo, cristianismo e islam."
+        "Su figura es central para las genealogías religiosas de judaísmo, cristianismo e islam.",
+        "No se dispone de evidencia contemporánea concluyente que identifique al Abraham individual ni confirme los episodios narrados.",
+        "El relato bíblico lo presenta como Abram antes de asociar su nombre con la alianza y la promesa."
       ],
       "curiosity": "Que algunas tradiciones sobre Abraham conserven recuerdos antiguos no demuestra que podamos identificar al individuo ni verificar los episodios de su relato.",
       "sources": [
@@ -242,7 +256,7 @@
       ],
       "historical_nature": "Figura fundacional de tradición; historicidad individual no verificable con la evidencia disponible",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -257,9 +271,11 @@
       "highlight_facts": [
         "Romanos, 1–2 Corintios, Gálatas, Filipenses, 1 Tesalonicenses y Filemón son las siete cartas ampliamente aceptadas como auténticas.",
         "Sus cartas son algunos de los textos cristianos más antiguos conservados, anteriores a los evangelios canónicos.",
-        "Hechos de los Apóstoles y las cartas paulinas ofrecen testimonios de naturaleza distinta y no siempre coinciden en detalles cronológicos."
+        "Hechos de los Apóstoles y las cartas paulinas ofrecen testimonios de naturaleza distinta y no siempre coinciden en detalles cronológicos.",
+        "Sus viajes y cartas documentan la formación de comunidades cristianas en ciudades del Mediterráneo oriental.",
+        "Pablo fue judío y entendió su misión entre no judíos dentro de su propia interpretación de la revelación de Cristo."
       ],
-      "curiosity": "Pablo se entendía a sí mismo como judío y situaba su misión dentro de una experiencia de revelación de Cristo; evitar describir su trayectoria con categorías religiosas modernas simplificadoras.",
+      "curiosity": "Pablo se entendía a sí mismo como judío y situaba su misión dentro de una experiencia de revelación de Cristo; evitar categorías religiosas modernas simplificadoras.",
       "sources": [
         {
           "title": "Oxford Bibliographies: Pauline Chronology — Mark Reasoner",
@@ -276,7 +292,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -291,7 +307,9 @@
       "highlight_facts": [
         "Fue obispo de Hipona y escribió Confesiones y La ciudad de Dios, dos obras influyentes de la Antigüedad tardía.",
         "Su trayectoria intelectual estuvo marcada por el maniqueísmo, el neoplatonismo y su conversión al cristianismo.",
-        "Sus controversias con donatistas y pelagianos influyeron en debates posteriores sobre gracia, Iglesia y autoridad."
+        "Sus controversias con donatistas y pelagianos influyeron en debates posteriores sobre gracia, Iglesia y autoridad.",
+        "En Confesiones reconstruyó su vida mediante memoria, oración y reflexión filosófica, no como una autobiografía neutral moderna.",
+        "Sus escritos circularon ampliamente y moldearon la teología latina medieval y posterior."
       ],
       "curiosity": "Las Confesiones no son una autobiografía neutral en sentido moderno, sino una obra literaria, filosófica y teológica de autorrepresentación.",
       "sources": [
@@ -310,7 +328,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -325,7 +343,9 @@
       "highlight_facts": [
         "La Summa theologiae fue escrita entre aproximadamente 1267 y 1273 y quedó inconclusa tras la tercera parte.",
         "Sus comentarios y síntesis filosóficas se apoyaron en traducciones y debates intelectuales de autores griegos, árabes y judíos.",
-        "Murió en la abadía de Fossanova el 7 de marzo de 1274."
+        "Murió en la abadía de Fossanova el 7 de marzo de 1274.",
+        "También escribió la Summa contra gentiles, obra distinta de la Summa theologiae.",
+        "Su pensamiento integró argumentos filosóficos aristotélicos con la teología cristiana dentro de la tradición escolástica."
       ],
       "curiosity": "La Summa contra gentiles y la Summa theologiae son obras diferentes, con objetivos y contextos propios; no deben confundirse.",
       "sources": [
@@ -344,7 +364,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -359,7 +379,9 @@
       "highlight_facts": [
         "Las 95 tesis de 1517 cuestionaron la predicación y práctica de las indulgencias y convocaron a debate teológico.",
         "La difusión de sus escritos dependió de imprentas, aliados políticos y movimientos religiosos más amplios.",
-        "En 1543 publicó escritos antijudíos que promovían medidas violentas contra comunidades judías; forman parte central de su legado problemático."
+        "En 1543 publicó escritos antijudíos que promovían medidas violentas contra comunidades judías; forman parte central de su legado problemático.",
+        "En 1521 fue excomulgado y compareció ante la Dieta de Worms, donde se le exigió retractarse.",
+        "Su traducción del Nuevo Testamento al alemán, publicada en 1522, contribuyó a la difusión de textos bíblicos en lengua vernácula."
       ],
       "curiosity": "La escena de Lutero clavando personalmente las tesis se convirtió en símbolo de la Reforma, pero su forma exacta no está establecida con certeza.",
       "sources": [
@@ -378,7 +400,7 @@
       ],
       "historical_nature": "Histórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental transversal incorporada; se mantienen las cautelas sobre historicidad, transmisión textual y atribución. aprobación editorial global otorgada; pendiente únicamente el control de producción antes de impresión.",
+      "editorial_note": "Bloque HIS-109–HIS-120 aprobado globalmente e integrado; se conservan cautelas historiográficas y los estados documentales existentes.",
       "production_status": "aprobado_produccion"
     },
     {
