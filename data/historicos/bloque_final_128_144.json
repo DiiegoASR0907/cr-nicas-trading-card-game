@@ -212,8 +212,10 @@
       "biography": "Héroe protagonista del poema épico en inglés antiguo Beowulf. La narración lo presenta como guerrero de los gautas que ayuda al rey danés Hrothgar contra Grendel y su madre y, décadas después, combate a un dragón. El poema incorpora nombres y referencias que pueden conservar recuerdos de sociedades escandinavas de la época de las migraciones, pero Beowulf como individuo no está documentado por fuentes contemporáneas independientes.",
       "highlight_facts": [
         "El único manuscrito superviviente forma parte del Nowell Codex, conservado en la British Library.",
-        "La fecha de composición del poema continúa discutida; el manuscrito fue copiado alrededor del año 1000.",
-        "La British Library cataloga el Nowell Codex como copiado a fines del siglo X o comienzos del XI y conserva la única copia medieval conocida del poema."
+        "El manuscrito fue copiado aproximadamente hacia el año 1000.",
+        "La fecha de composición del poema continúa siendo debatida.",
+        "El poema presenta a Beowulf como guerrero de los gautas que ayuda a Hrothgar contra Grendel y su madre.",
+        "Con 3.182 versos, Beowulf es una obra fundamental de la literatura en inglés antiguo."
       ],
       "curiosity": "El poema tiene 3.182 versos y es una de las obras fundamentales de la literatura en inglés antiguo.",
       "sources": [
@@ -232,7 +234,7 @@
       ],
       "historical_nature": "Legendario / literario",
       "verification_status": "en_verificacion",
-      "editorial_note": "El personaje pertenece a la épica. Distinguir posibles recuerdos históricos del mundo escandinavo de la trama heroica y sobrenatural.",
+      "editorial_note": "El personaje pertenece a la épica. Distinguir posibles recuerdos históricos del mundo escandinavo de la trama heroica y sobrenatural. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -248,9 +250,11 @@
       "dates": "Sin fechas históricas; tradición conservada en poemas eddicos y sagas medievales",
       "biography": "Héroe legendario del ciclo de los nibelungos, conocido en la tradición nórdica como Sigurd. Los relatos lo vinculan con la muerte del dragón Fáfnir, un tesoro maldito y su relación con Brynhild y los burgundios. Las versiones germánicas y nórdicas presentan diferencias importantes y combinan motivos míticos, heroicos y posibles recuerdos de conflictos históricos del periodo de las migraciones. No existe una biografía histórica verificable del personaje.",
       "highlight_facts": [
-        "La Völsunga saga, redactada en Islandia en la Edad Media, desarrolla una de las versiones nórdicas más conocidas.",
+        "La Völsunga saga, redactada en Islandia durante la Edad Media, desarrolla una de las versiones nórdicas más conocidas del héroe.",
         "El Nibelungenlied integra la leyenda de Sigfrido con recuerdos literarios del destino de los burgundios.",
-        "La Völsunga saga fue redactada aproximadamente entre 1200 y 1270; las versiones nórdicas y germánicas son tradiciones relacionadas, pero no idénticas."
+        "La Völsunga saga fue redactada aproximadamente entre los siglos XIII y XIV, según la datación y el manuscrito estudiado.",
+        "Las versiones germánicas y nórdicas presentan diferencias en personajes, episodios y relaciones.",
+        "La muerte del dragón Fáfnir y el tesoro maldito pertenecen a la tradición heroica, no a una biografía histórica verificable."
       ],
       "curiosity": "El nombre Sigurd en la tradición nórdica y Siegfried en la germánica corresponde a versiones relacionadas, pero no idénticas, del héroe.",
       "sources": [
@@ -269,7 +273,7 @@
       ],
       "historical_nature": "Legendario / literario",
       "verification_status": "en_verificacion",
-      "editorial_note": "Distinguir Sigfrido/Siegfried de Sigurd según las tradiciones. No presentar el episodio del dragón ni la biografía épica como hechos históricos.",
+      "editorial_note": "Distinguir Sigfrido/Siegfried de Sigurd según las tradiciones. No presentar el episodio del dragón ni la biografía épica como hechos históricos. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -284,9 +288,11 @@
       "dates": "La Lista Real Sumeria lo sitúa en un pasado remoto; si tuvo base histórica, se propone aproximadamente c. 2700 a. C., sin confirmación contemporánea",
       "biography": "Rey de Uruk y héroe de la literatura mesopotámica, protagonista de la Epopeya de Gilgamesh. El relato narra su amistad con Enkidu, la búsqueda de fama y su viaje para afrontar la mortalidad. Gilgamesh aparece también en la Lista Real Sumeria, texto que mezcla gobernantes históricos, mitos y reinados extraordinariamente largos. El Museo Metropolitano señala que no se conserva información contemporánea que confirme su vida; pudo existir un rey histórico detrás de la figura literaria, pero no está demostrado.",
       "highlight_facts": [
-        "La Epopeya de Gilgamesh circuló en distintas versiones y fue copiada en tablillas cuneiformes en Mesopotamia y regiones vecinas.",
+        "La Epopeya de Gilgamesh circuló en distintas versiones y fue copiada en tablillas cuneiformes.",
         "La Lista Real Sumeria combina memoria política, legitimación dinástica y elementos míticos.",
-        "El Metropolitan Museum señala que no se conoce información contemporánea que confirme a Gilgamesh como individuo histórico; la fecha c. 2700 a. C. es hipotética."
+        "No se conserva información contemporánea que confirme a Gilgamesh como individuo histórico.",
+        "Si existió un rey detrás de la figura literaria, su identificación y cronología siguen siendo hipotéticas.",
+        "La epopeya incluye una versión mesopotámica del relato del gran diluvio."
       ],
       "curiosity": "La epopeya incluye una versión mesopotámica del relato del gran diluvio, transmitida en una de las aventuras que Gilgamesh escucha durante su búsqueda.",
       "sources": [
@@ -305,7 +311,7 @@
       ],
       "historical_nature": "Semihistórico / legendario",
       "verification_status": "en_verificacion",
-      "editorial_note": "No afirmar que Gilgamesh existió como hecho probado. Presentar la posibilidad de un antecedente real como hipótesis y explicar el carácter mixto de la Lista Real.",
+      "editorial_note": "No afirmar que Gilgamesh existió como hecho probado. Presentar la posibilidad de un antecedente real como hipótesis y explicar el carácter mixto de la Lista Real. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -320,9 +326,11 @@
       "dates": "Sin fechas biográficas verificables; balada compuesta probablemente en los siglos V–VI",
       "biography": "Heroína de la Balada de Mulan, poema que relata cómo una joven toma el lugar de su padre en el servicio militar, combate durante años y regresa a casa sin reclamar honores. La balada más antigua se vincula al contexto de las dinastías septentrionales, pero su protagonista no puede identificarse con una persona histórica concreta. Las versiones posteriores añadieron detalles y reinterpretaron su historia según ideales familiares, de género y lealtad de distintas épocas.",
       "highlight_facts": [
-        "La balada se asocia con el periodo de las Dinastías del Norte y del Sur; una versión temprana se conoce por referencias textuales del siglo VI.",
-        "La versión conservada más conocida aparece en una antología de canciones compilada durante la dinastía Song.",
-        "La referencia más temprana conocida de la balada se atribuye a una compilación de alrededor de 568, hoy perdida; la versión conservada más antigua está en una antología Song."
+        "La balada se asocia con el periodo de las Dinastías del Norte y del Sur.",
+        "Una referencia temprana a la balada se vincula con una compilación de alrededor de 568, hoy perdida.",
+        "La versión conservada más antigua conocida aparece en una antología de la dinastía Song.",
+        "En la balada, Mulan toma el lugar de su padre en el servicio militar y regresa sin reclamar honores.",
+        "Las adaptaciones posteriores añadieron detalles y reinterpretaron la historia según los valores de distintas épocas."
       ],
       "curiosity": "En la balada temprana, el gobernante es llamado «khan», un detalle que refleja el contexto político y cultural del norte de China de aquel periodo.",
       "sources": [
@@ -341,7 +349,7 @@
       ],
       "historical_nature": "Legendario / tradición literaria",
       "verification_status": "en_verificacion",
-      "editorial_note": "No asignar una fecha de nacimiento ni afirmar que la balada narra una biografía comprobada. Diferenciar texto temprano y adaptaciones posteriores.",
+      "editorial_note": "No asignar una fecha de nacimiento ni afirmar que la balada narra una biografía comprobada. Diferenciar texto temprano y adaptaciones posteriores. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -359,7 +367,9 @@
       "highlight_facts": [
         "Las principales narraciones sobre Ragnar fueron redactadas siglos después de la época en que sitúan sus acciones.",
         "Saxo Grammaticus y las sagas islandesas ofrecen relatos que no coinciden plenamente entre sí.",
-        "La historiografía no es unánime: Ó Corráin defiende una base histórica para Ragnarr, mientras la tradición biográfica y su parentesco con Ivar requieren cautela."
+        "Algunos investigadores consideran que la figura pudo reunir episodios asociados a varios caudillos de la Era Vikinga.",
+        "La historiografía presenta posiciones distintas sobre si Ragnar tuvo una base histórica.",
+        "La genealogía que lo conecta con Ivar el Deshuesado no debe presentarse como un parentesco probado."
       ],
       "curiosity": "La frase sobre los «cerditos» que gruñirán al conocer el destino del viejo jabalí pertenece a la tradición literaria de su muerte y no debe tratarse como cita contemporánea comprobada.",
       "sources": [
@@ -378,7 +388,7 @@
       ],
       "historical_nature": "Semihistórico / legendario",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental: retirada la referencia de FamilySearch por no ser fuente historiográfica. Se incorporan estudios académicos que muestran posiciones distintas sobre la historicidad de Ragnar; no afirmar identidad única ni genealogía con Ivar como hechos probados. aprobación editorial global otorgada; pendiente únicamente el control de producción.",
+      "editorial_note": "Integración documental: retirada la referencia de FamilySearch por no ser fuente historiográfica. Se incorporan estudios académicos que muestran posiciones distintas sobre la historicidad de Ragnar; no afirmar identidad única ni genealogía con Ivar como hechos probados. aprobación editorial global otorgada; pendiente únicamente el control de producción. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -395,8 +405,10 @@
       "biography": "Caudillo vikingo conocido en fuentes anglosajonas como uno de los líderes del Gran Ejército Pagano que invadió varios reinos anglosajones desde 865. La Crónica anglosajona y otros testimonios permiten estudiar campañas y alianzas de líderes escandinavos, aunque la identificación exacta de Ívarr de las sagas con cada mención de «Ivar» requiere cautela. El sobrenombre «el Deshuesado» aparece en tradiciones nórdicas y su explicación —discapacidad, apodo figurado o interpretación narrativa— no es segura.",
       "highlight_facts": [
         "Las fuentes anglosajonas registran la actividad del Gran Ejército Pagano en Inglaterra desde 865.",
-        "Las sagas lo integran en la familia legendaria de Ragnar Lodbrok; esa genealogía no está demostrada por documentación contemporánea.",
-        "El Oxford Dictionary of National Biography registra a Ívarr como caudillo vikingo fallecido en 873 y advierte que su vida se mezcla con añadidos legendarios."
+        "Ivar aparece asociado a campañas y alianzas de líderes escandinavos en las islas británicas.",
+        "Las sagas lo integran en la familia legendaria de Ragnar Lodbrok, pero esa genealogía no está demostrada por documentación contemporánea.",
+        "El Oxford Dictionary of National Biography registra a Ívarr como caudillo vikingo fallecido en 873.",
+        "El sobrenombre «el Deshuesado» tiene explicaciones diversas y no permite establecer un diagnóstico histórico."
       ],
       "curiosity": "El sobrenombre «el Deshuesado» ha generado explicaciones diversas, pero ninguna debe presentarse como diagnóstico histórico cierto.",
       "sources": [
@@ -415,7 +427,7 @@
       ],
       "historical_nature": "Semihistórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Diferenciar al líder atestiguado en fuentes sobre las campañas de 865–870 de la genealogía y episodios legendarios de las sagas.",
+      "editorial_note": "Diferenciar al líder atestiguado en fuentes sobre las campañas de 865–870 de la genealogía y episodios legendarios de las sagas. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -431,8 +443,10 @@
       "biography": "Sabio, cantor y héroe central del Kalevala, epopeya compilada por Elias Lönnrot a partir de poesía oral finlandesa y carelia. Se le representa como un anciano dotado de conocimiento y poder musical, cuya voz y canto influyen sobre el mundo y los demás personajes. No es una persona histórica: su perfil pertenece a tradiciones orales de larga transmisión que fueron seleccionadas, ordenadas y editadas en el siglo XIX.",
       "highlight_facts": [
         "La primera edición del Kalevala apareció en 1835 y la versión ampliada en 1849.",
-        "El personaje reúne motivos de poesía oral y de la mitología finesa y carelia.",
-        "La edición inicial del Kalevala apareció en 1835 y la versión ampliada en 1849; ambas son compilaciones editoriales de materiales orales, no transcripciones intactas de una epopeya única."
+        "Väinämöinen reúne motivos de la poesía oral finlandesa y carelia.",
+        "Elias Lönnrot seleccionó, ordenó y editó materiales orales para construir la epopeya.",
+        "El Kalevala no es una transcripción intacta de una única obra oral antigua.",
+        "El kantele, instrumento asociado a Väinämöinen, se convirtió en un símbolo cultural reconocible de la epopeya."
       ],
       "curiosity": "El kantele, instrumento de cuerda asociado a Väinämöinen, se convirtió en uno de los símbolos culturales más reconocibles del Kalevala.",
       "sources": [
@@ -451,7 +465,7 @@
       ],
       "historical_nature": "Legendario / mitológico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Tratar como personaje mitológico. Documentar la diferencia entre tradición oral, trabajo editorial de Lönnrot y reconstrucciones modernas de la mitología finesa.",
+      "editorial_note": "Tratar como personaje mitológico. Documentar la diferencia entre tradición oral, trabajo editorial de Lönnrot y reconstrucciones modernas de la mitología finesa. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -467,9 +481,11 @@
       "dates": "Murió en 778 según la tradición histórica carolingia; fecha de nacimiento desconocida",
       "biography": "Roland o Hruodland fue un prefecto de la Marca de Bretaña mencionado por fuentes carolingias como uno de los jefes muertos en la emboscada de Roncesvalles del año 778. La Chanson de Roland, compuesta varios siglos después, transformó ese episodio en una epopeya caballeresca donde Roland aparece como sobrino de Carlomagno, portador de la espada Durendal y héroe de una batalla contra fuerzas musulmanas. La emboscada histórica fue atribuida a vascones, no a un ejército sarraceno como en el poema.",
       "highlight_facts": [
-        "Einhard menciona a Hruodland entre los jefes de la retaguardia muertos durante el regreso de Carlomagno en 778.",
-        "La Chanson de Roland se conserva en manuscritos medievales y es una de las chansons de geste más influyentes.",
-        "Einhard menciona a Hruodland en la retaguardia muerta en 778, aunque la transmisión manuscrita del pasaje presenta variantes que requieren edición crítica."
+        "Einhard menciona a Hruodland entre los jefes muertos durante el regreso de Carlomagno en 778.",
+        "La Chanson de Roland transformó siglos después el episodio en una epopeya caballeresca.",
+        "La emboscada histórica fue atribuida a vascones, no a un ejército sarraceno como en el poema.",
+        "La espada Durendal y la relación de Roland como sobrino de Carlomagno pertenecen a la elaboración épica.",
+        "El breve registro carolingio y la epopeya posterior muestran cómo la memoria literaria transformó un episodio histórico."
       ],
       "curiosity": "La diferencia entre el breve registro carolingio y la épica posterior permite observar cómo la memoria literaria transformó una emboscada local en una gran epopeya.",
       "sources": [
@@ -488,7 +504,7 @@
       ],
       "historical_nature": "Semihistórico / épico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental: diferenciar el Hruodland mencionado en la tradición carolingia de la figura épica posterior; la identificación y el texto de Einhard requieren atención a variantes manuscritas. aprobación editorial global otorgada; pendiente únicamente el control de producción.",
+      "editorial_note": "Integración documental: diferenciar el Hruodland mencionado en la tradición carolingia de la figura épica posterior; la identificación y el texto de Einhard requieren atención a variantes manuscritas. aprobación editorial global otorgada; pendiente únicamente el control de producción. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -505,8 +521,10 @@
       "biography": "Héroe central del ciclo del Úlster, conocido por su papel en el Táin Bó Cúailnge y por defender Ulster frente a los ejércitos de Connacht. Los relatos lo vinculan con el rey Conchobar, la guerrera Scáthach y la transformación de su cuerpo en frenesí de combate. Los textos conservados reflejan una tradición narrativa irlandesa transmitida oralmente y puesta por escrito en la Edad Media; no existe evidencia para tratarlo como un guerrero histórico identificable.",
       "highlight_facts": [
         "El ciclo del Úlster se conserva en manuscritos medievales como Lebor na hUidre y versiones posteriores.",
-        "Las historias combinan elementos heroicos, sobrenaturales y referencias a instituciones y paisajes de la Irlanda medieval.",
-        "Los testimonios manuscritos medievales del ciclo del Úlster preservan versiones literarias; no constituyen pruebas contemporáneas de la existencia de Cú Chulainn."
+        "El Táin Bó Cúailnge es uno de los relatos centrales de su tradición.",
+        "Las historias combinan elementos heroicos, sobrenaturales y referencias a paisajes e instituciones de la Irlanda medieval.",
+        "Los manuscritos preservan versiones literarias, no pruebas contemporáneas de la existencia del héroe.",
+        "Su nombre se interpreta tradicionalmente como «el perro de Culann», a partir del relato del perro del herrero."
       ],
       "curiosity": "Su nombre se interpreta tradicionalmente como «el perro de Culann», derivado del relato en que asume la función de guardián tras matar al perro del herrero.",
       "sources": [
@@ -525,7 +543,7 @@
       ],
       "historical_nature": "Legendario / literario",
       "verification_status": "en_verificacion",
-      "editorial_note": "Tratar como héroe literario del ciclo del Úlster. No convertir la geografía o los posibles reflejos sociales de los relatos en prueba de existencia individual.",
+      "editorial_note": "Tratar como héroe literario del ciclo del Úlster. No convertir la geografía o los posibles reflejos sociales de los relatos en prueba de existencia individual. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -541,9 +559,11 @@
       "dates": "Tradicionalmente situado a comienzos del siglo XIV; sin fechas verificables",
       "biography": "Héroe legendario suizo al que se atribuye la resistencia contra el alguacil de los Habsburgo Hermann Gessler. La historia más conocida cuenta que fue obligado a disparar una ballesta contra una manzana colocada sobre la cabeza de su hijo y que posteriormente mató a Gessler. No se ha encontrado documentación contemporánea fiable que confirme su existencia o los episodios atribuidos; la leyenda se convirtió en un símbolo de libertad y resistencia política en la memoria suiza.",
       "highlight_facts": [
-        "La figura aparece en la tradición escrita suiza tardomedieval, incluida la crónica conocida como Libro Blanco de Sarnen.",
-        "El motivo del disparo a la manzana tiene paralelos en relatos folclóricos europeos anteriores o independientes.",
-        "El White Book of Sarnen, compilado hacia 1470/1471, contiene una de las primeras versiones escritas de la leyenda, siglos después de la fecha tradicional."
+        "La figura aparece en la tradición escrita suiza tardomedieval, incluida el Libro Blanco de Sarnen.",
+        "El Libro Blanco de Sarnen fue compilado hacia 1470–1471, siglos después de la fecha tradicional de Tell.",
+        "El motivo del disparo a la manzana tiene paralelos en relatos folclóricos europeos.",
+        "No se ha encontrado documentación contemporánea fiable que confirme la existencia de Tell o los episodios atribuidos.",
+        "La leyenda se convirtió en un símbolo de libertad y resistencia política en la memoria suiza."
       ],
       "curiosity": "La historia de Tell fue adaptada en obras teatrales, literatura y música, incluida la ópera Guillaume Tell de Gioachino Rossini.",
       "sources": [
@@ -562,7 +582,7 @@
       ],
       "historical_nature": "Legendario",
       "verification_status": "en_verificacion",
-      "editorial_note": "No presentarlo como personaje histórico probado. Distinguir la primera documentación de la leyenda, los motivos folclóricos y su uso como símbolo nacional.",
+      "editorial_note": "No presentarlo como personaje histórico probado. Distinguir la primera documentación de la leyenda, los motivos folclóricos y su uso como símbolo nacional. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -579,9 +599,11 @@
       "dates": "c. 225–248 d. C. (fechas tradicionales aproximadas)",
       "biography": "Líder de una rebelión contra el dominio de los Wu orientales en el territorio del actual Vietnam durante el siglo III. La tradición vietnamita la recuerda como una comandante que encabezó fuerzas locales y murió tras la derrota del levantamiento en 248. Las fuentes sobre su vida son escasas y las narraciones posteriores incorporaron elementos legendarios; por ello, deben diferenciarse los datos sobre la rebelión y la memoria cultural de los detalles biográficos transmitidos siglos después.",
       "highlight_facts": [
-        "La tradición sitúa el levantamiento en 248 contra la administración de los Wu orientales.",
+        "La tradición sitúa el levantamiento contra los Wu orientales en 248.",
         "Su figura ha sido recordada en Vietnam como símbolo de resistencia y liderazgo femenino.",
-        "La rebelión regional de 248 se estudia en fuentes sobre la administración Wu, pero Keith Taylor advierte que los registros chinos no nombran a Lady Triệu; los detalles personales proceden de tradición vietnamita posterior."
+        "Los registros chinos no nombran a Lady Triệu en el registro principal del episodio; los detalles personales proceden de tradición vietnamita posterior.",
+        "Las fechas de nacimiento atribuidas a ella no están comprobadas documentalmente.",
+        "Los relatos posteriores describen su presencia en combate de forma heroica, pero los detalles físicos y discursos atribuidos no deben tratarse como testimonios contemporáneos."
       ],
       "curiosity": "Las crónicas y relatos populares posteriores describen su presencia en combate de forma heroica; los detalles físicos y discursos atribuidos a ella no deben asumirse como testimonios contemporáneos.",
       "sources": [
@@ -600,7 +622,7 @@
       ],
       "historical_nature": "Semihistórico",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental: retirada la referencia sobre las hermanas Trưng por no documentar a Lady Triệu. Se conserva 248 como fecha tradicional del levantamiento, pero no 225 como nacimiento comprobado; fuentes vietnamitas tardías y estudios modernos deben distinguirse, y las fuentes chinas no nombran a la líder en el registro principal del episodio. aprobación editorial global otorgada; pendiente únicamente el control de producción.",
+      "editorial_note": "Integración documental: retirada la referencia sobre las hermanas Trưng por no documentar a Lady Triệu. Se conserva 248 como fecha tradicional del levantamiento, pero no 225 como nacimiento comprobado; fuentes vietnamitas tardías y estudios modernos deben distinguirse, y las fuentes chinas no nombran a la líder en el registro principal del episodio. aprobación editorial global otorgada; pendiente únicamente el control de producción. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     },
     {
@@ -619,7 +641,9 @@
       "highlight_facts": [
         "El ciclo feniano constituye un amplio corpus de relatos sobre Fionn y su grupo de guerreros-cazadores.",
         "Los relatos combinan tradiciones heroicas, poesía, motivos sobrenaturales y valores sociales de distintas épocas.",
-        "El Early Fenian Corpus de University College Cork cataloga textos, fechas de composición, manuscritos y ediciones; el ciclo no es una única obra ni una biografía fija."
+        "El Early Fenian Corpus de University College Cork cataloga textos, fechas de composición, manuscritos y ediciones.",
+        "El ciclo no es una única obra ni una biografía fija, sino una tradición literaria desarrollada durante siglos.",
+        "Fionn aparece bajo variantes del nombre Finn en tradiciones irlandesas y escocesas y fue reinterpretado en la cultura popular moderna."
       ],
       "curiosity": "En la tradición irlandesa y escocesa, el personaje aparece también bajo variantes del nombre Finn y fue reinterpretado en la cultura popular moderna.",
       "sources": [
@@ -638,7 +662,7 @@
       ],
       "historical_nature": "Legendario / literario",
       "verification_status": "en_verificacion",
-      "editorial_note": "Integración documental: reforzado con catálogo académico del Early Fenian Corpus y bibliografía especializada; diferenciar corpus textual, variantes lingüísticas y fechas de manuscritos. aprobación editorial global otorgada; pendiente únicamente el control de producción.",
+      "editorial_note": "Integración documental: reforzado con catálogo académico del Early Fenian Corpus y bibliografía especializada; diferenciar corpus textual, variantes lingüísticas y fechas de manuscritos. aprobación editorial global otorgada; pendiente únicamente el control de producción. Bloque HIS-133–HIS-144 aprobado globalmente e integrado con cinco hechos por ficha; se preservan los estados documentales y de producción.",
       "production_status": "aprobado_produccion"
     }
   ],
